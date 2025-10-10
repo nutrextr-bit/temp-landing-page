@@ -1,7 +1,7 @@
 "use client"
 
 import { Accordion, AccordionContent, AccordionItem, AccordionTrigger } from "@/components/ui/accordion"
-
+//heleo
 export function FAQ() {
   return (
     <section id="faq" className="container mx-auto px-6 py-12 md:py-16">
