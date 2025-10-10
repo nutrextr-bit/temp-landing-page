@@ -29,7 +29,7 @@ export function WaitlistSection() {
       setStatus("success")
       setMessage("Thanks! You’re on the list. We’ll be in touch soon.")
       form.reset()
-    } catch (err) {
+    } catch {
       setStatus("error")
       setMessage("Something went wrong. Please try again.")
     }
